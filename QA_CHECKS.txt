@@ -1,0 +1,7 @@
+TCG SOP Wizard Clean 19 QA
+- ZIP is flat: upload all files directly to GitHub root.
+- Only dashboard button placement was changed from Clean 18.
+- Dashboard buttons now sit higher and closer to center, below the WIZARD artwork without covering it.
+- Required SOP and Urgent Process Change add buttons remain below their request cards.
+- Create SOP Main Assembly dropdown retained: SBX, CNV, CHS, OTHER.
+- Create SOP steps remain unlimited and support multiple photos per step.
